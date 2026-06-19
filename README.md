@@ -1,6 +1,6 @@
 # Browser
 
-A Snapback integration (`com.focus.browser`). Open tabs and windows across Chrome, Arc, Brave, Edge and Safari — all running browsers at once.
+A Snapback integration (`sh.snapback.browser`). Open tabs and windows across Chrome, Arc, Brave, Edge and Safari — all running browsers at once.
 
 ## Build
 

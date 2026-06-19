@@ -156,7 +156,7 @@ export default defineIntegration<State>({
       (v2?.app && Array.isArray(v2.tabs) ? { browsers: [{ app: v2.app, tabs: v2.tabs }] } : { browsers: [] }),
   },
   manifest: {
-    id: 'com.focus.browser',
+    id: 'sh.snapback.browser',
     name: 'Browser',
     version: '1.0.0',
     schemaVersion: 3,
